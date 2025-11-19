@@ -19,6 +19,7 @@ It includes a command-line shell and an associated scripting language.
 * [Data](#data)
 * [Documentation Helper](#documentation-helper)
 * [Editors and IDEs](#editors-and-ides)
+* [Exchange and Outlook](#exchange-and-outlook)
 * [Frameworks](#frameworks)
 * [Interactive Learning](#interactive-learning)
 * [Logging](#logging)
@@ -142,6 +143,10 @@ It includes a command-line shell and an associated scripting language.
 * [PowerShell Plus](https://www.idera.com/productssolutions/freetools/powershellplus) - All in one IDE.
 * [SublimeText package](https://github.com/SublimeText/PowerShell) - PowerShell language support for Sublime Text.
 * [Atom package](https://github.com/jugglingnutcase/language-powershell) - PowerShell language support for Atom.
+
+## Exchange and Outlook
+
+* [Set-OutlookSignatures](https://set-outlooksignatures.com) - Email signatures and out-of-office replies for Exchange and Outlook.
 
 ## Frameworks
 
